@@ -1,0 +1,25 @@
+name: Windows checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "src/**"
+      - "tests/**"
+      - "build.ps1"
+      - ".github/workflows/check.yml"
+permissions:
+  contents: read
+jobs:
+  checks:
+    timeout-minutes: 8
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build and test the wizard
+        shell: powershell
+        run: .\build.ps1 -Test
+      - name: Confirm install, uninstall and reinstall on a clean runner
+        shell: powershell
+        run: .\tests\Windows.ps1
