@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self' data:">
+  <title>Настройка подключения • Windows</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="page.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+  <main>
+    <div class="top"><div class="system"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 1h10v10H1zM13 1h10v10H13zM1 13h10v10H1zM13 13h10v10H13z"/></svg> Windows 10 / 11 · x64</div>
+    <span class="country"><i></i>Нидерланды</span></div>
+    <h1>Настройка подключения</h1>
+    <p class="lead">Открой эту страницу на компьютере, где будешь устанавливать Happ.</p>
+    <section>
+      <article>
+        <span class="num">1</span>
+        <div><h2>Скачай мастер</h2><p>Сохрани файл <strong>Connect-NL.exe</strong> в «Загрузки».</p></div>
+        <a class="button" id="download" href="https://github.com/Artikroll/connection-setup-win/releases/download/v1.0.0/Connect-NL.exe" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать установщик</a>
+      </article>
+      <article>
+        <span class="num">2</span>
+        <div><h2>Скопируй подписку</h2><p id="desc" role="status" aria-live="polite">Открой полную личную ссылку, чтобы скопировать подписку.</p></div>
+        <button class="button" type="button" id="copy" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg><span>Скопировать подписку</span></button>
+        <input id="manual" hidden readonly aria-label="Адрес подписки" spellcheck="false" autocomplete="off">
+      </article>
+      <article>
+        <span class="num">3</span>
+        <div><h2>Запусти Connect-NL.exe</h2>
+          <p>Открой файл из «Загрузок» и нажми синюю кнопку в мастере. Подтверди запросы Windows и добавление подписки. Если сервер не выбрался сам, нажми «Нидерланды» и кнопку подключения в Happ.</p>
+        </div>
+      </article>
+    </section>
+    <aside><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg><span>На время переустановки соединение прервётся. Мастер сохранит копию настроек, удалит старый Happ и установит новую копию со сбросом настроек. Не пересылай личную ссылку другим.</span></aside>
+    <details><summary>О файле и резервной копии</summary>
+      <p>Независимый мастер без цифровой подписи. Он скачает официальный установщик Happ 4.8.17 (121 МБ) и проверит его контрольную сумму. Ссылка считывается из буфера обмена после нажатия кнопки установки. Копия данных текущего пользователя сохраняется в <code>%LOCALAPPDATA%\ConnectionSetup</code>.</p>
+      <p><a href="https://github.com/Artikroll/connection-setup-win" rel="noreferrer">Исходный код и описание</a></p>
+    </details>
+  </main>
+</body>
+</html>
